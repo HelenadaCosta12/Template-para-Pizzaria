@@ -1,6 +1,8 @@
 export function formatCurrency(value: number): string {
-  return new Intl.NumberFormat('pt-PT', {
+  return new Intl.NumberFormat('pt-AO', {
     style: 'currency',
-    currency: 'EUR',
+    currency: 'AOA',
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 2,
   }).format(value);
 }

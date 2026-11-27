@@ -96,7 +96,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
   const discount = Number((subtotal * discountRate).toFixed(2));
   const afterDiscount = Math.max(0, subtotal - discount);
   const deliveryFee =
-    deliveryMode === 'pickup' || afterDiscount === 0 || afterDiscount >= 30 ? 0 : 2.9;
+    deliveryMode === 'pickup' || afterDiscount === 0 || afterDiscount >= 30000 ? 0 : 2900;
   const total = Number((afterDiscount + deliveryFee).toFixed(2));
 
   const handleApplyPromo = (e: React.FormEvent) => {
@@ -405,7 +405,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                         <span>
                           {deliveryMode === 'pickup'
                             ? 'Levantamento em loja'
-                            : 'Taxa de entrega (grátis ≥ 30 €)'}
+                            : 'Taxa de entrega (grátis ≥ 30 000 Kz)'}
                         </span>
                         <span className="font-mono tabular-nums">
                           {deliveryFee === 0 ? 'Grátis' : formatCurrency(deliveryFee)}
