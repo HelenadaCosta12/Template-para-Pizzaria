@@ -1,0 +1,6 @@
+{
+  "name": "Forno Bella — Pizzaria Artesanal",
+  "description": "Template interativo de pizzaria italiana artesanal com animações fluidas, cardápio personalizável e pedido online integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

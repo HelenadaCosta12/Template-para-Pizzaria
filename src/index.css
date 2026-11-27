@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oswald", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Subtle vertical textured ribbing inspired by the crimson hero canvas */
+.hero-crimson-texture {
+  background-color: #9b1c16;
+  background-image:
+    radial-gradient(circle at 50% 42%, rgba(220, 48, 38, 0.35) 0%, rgba(122, 18, 13, 0.92) 76%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.055) 0px,
+      rgba(0, 0, 0, 0.055) 10px,
+      transparent 10px,
+      transparent 22px
+    );
+}
+
+/* Subtle distressed print texture overlay for display text */
+.distressed-headline {
+  text-shadow: 0 10px 30px rgba(60, 8, 5, 0.45);
+}
